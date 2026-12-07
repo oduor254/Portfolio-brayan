@@ -108,10 +108,10 @@
   },
   {
     "id": 11,
-    "title": "Customer Segmentation (RFM)",
-    "description": "RFM segmentation of 5,800+ real customers of a UK online retailer in Python and pandas. Cleans 1M+ transactions (duplicates, missing customers, fees, returns netted off), scores recency, frequency and spend, and maps customers to 10 segments with a recommended action for each.",
-    "technologies": ["Python", "pandas", "RFM", "Customer Analytics", "Next.js"],
-    "impact": "Showed that 14% of customers (Champions) bring in 52% of revenue, and identified 713 lapsed regular buyers worth £1.4M for a targeted win-back campaign.",
+    "title": "Customer Segmentation & Retention",
+    "description": "RFM segmentation of 5,800+ real customers of a UK online retailer in Python and pandas. Cleans 1M+ transactions (duplicates, missing customers, fees, returns netted off), scores recency, frequency and spend, and maps customers to 10 segments with a recommended action for each. A SQL cohort analysis in PostgreSQL then tracks monthly retention, handling left-censored and partial-month data.",
+    "technologies": ["Python", "pandas", "SQL", "PostgreSQL", "Cohort Analysis", "RFM"],
+    "impact": "Showed that 14% of customers (Champions) bring in 52% of revenue, and identified 713 lapsed regular buyers worth £1.4M for a targeted win-back campaign. Cohorts showed new customers fell 54% while retention held steady: an acquisition problem, not a retention one.",
     "liveDemo": "https://data-projects-eight.vercel.app/customers",
     "github": "https://github.com/oduor254/data-projects/tree/main/customer-segmentation",
     "category": "Analytics"

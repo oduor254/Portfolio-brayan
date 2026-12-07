@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { FiExternalLink, FiGithub, FiTrendingUp } from 'react-icons/fi'
 import projects from '../data/projects.json'
 
-const categories = ['All', 'Dashboard', 'Analytics']
+const categories = ['All', 'Dashboard', 'Analytics', 'Data Engineering']
 
 export default function Projects() {
   const [filter, setFilter] = useState('All')
@@ -111,21 +111,26 @@ export default function Projects() {
                   </div>
 
                   {/* Buttons */}
+                  {/* "#" means no link yet: hide the button instead of showing a dead one */}
                   <div className="flex gap-3 mt-auto">
-                    <a
-                      href={project.liveDemo}
-                      className="flex items-center gap-1.5 px-4 py-2 bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 rounded-lg text-sm hover:bg-cyan-500/20 transition-colors flex-1 justify-center font-medium"
-                    >
-                      <FiExternalLink size={14} /> Live Demo
-                    </a>
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex items-center gap-1.5 px-4 py-2 bg-white/5 text-slate-400 border border-white/10 rounded-lg text-sm hover:text-white hover:bg-white/10 transition-colors flex-1 justify-center font-medium"
-                    >
-                      <FiGithub size={14} /> GitHub
-                    </a>
+                    {project.liveDemo !== '#' && (
+                      <a
+                        href={project.liveDemo}
+                        className="flex items-center gap-1.5 px-4 py-2 bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 rounded-lg text-sm hover:bg-cyan-500/20 transition-colors flex-1 justify-center font-medium"
+                      >
+                        <FiExternalLink size={14} /> Live Demo
+                      </a>
+                    )}
+                    {project.github !== '#' && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex items-center gap-1.5 px-4 py-2 bg-white/5 text-slate-400 border border-white/10 rounded-lg text-sm hover:text-white hover:bg-white/10 transition-colors flex-1 justify-center font-medium"
+                      >
+                        <FiGithub size={14} /> GitHub
+                      </a>
+                    )}
                   </div>
                 </div>
               </motion.div>

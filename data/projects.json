@@ -75,5 +75,25 @@
     "liveDemo": "https://newproducts.vercel.app/",
     "github": "#",
     "category": "Dashboard"
+  },
+  {
+    "id": 8,
+    "title": "Weather ETL Pipeline: API to PostgreSQL",
+    "description": "Python pipeline that pulls daily weather for Nairobi and Mombasa from the Open-Meteo REST API, reshapes the JSON into clean rows, and loads them into PostgreSQL. Runs automatically every morning and includes a historical backfill and a unit test.",
+    "technologies": ["Python", "PostgreSQL", "REST API", "requests", "psycopg", "Task Scheduler"],
+    "impact": "Maintains 5,000+ rows of daily weather since 2020 with idempotent upserts, so re-runs never duplicate data and missed days catch up automatically.",
+    "liveDemo": "#",
+    "github": "https://github.com/oduor254/data-projects/tree/main/weather-etl",
+    "category": "Data Engineering"
+  },
+  {
+    "id": 9,
+    "title": "SQL Weather Analysis",
+    "description": "Six questions answered in PostgreSQL on the pipeline's data, from aggregates and CTEs to window functions (RANK, LAG, rolling sums) and a gaps-and-islands query for consecutive dry days.",
+    "technologies": ["SQL", "PostgreSQL", "Window Functions", "CTEs", "pgAdmin"],
+    "impact": "Confirmed Kenya's two rainy seasons in the data and surfaced a 48-day drought in Nairobi in early 2023 and a 2°C rise in average highs from 2020 to 2024.",
+    "liveDemo": "#",
+    "github": "https://github.com/oduor254/data-projects/tree/main/sql-weather-analysis",
+    "category": "Analytics"
   }
 ]

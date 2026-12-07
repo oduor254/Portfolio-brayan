@@ -79,9 +79,9 @@
   {
     "id": 8,
     "title": "Weather ETL Pipeline: API to PostgreSQL",
-    "description": "Python pipeline that pulls daily weather for Nairobi and Mombasa from the Open-Meteo REST API, reshapes the JSON into clean rows, and loads them into PostgreSQL. Runs automatically every morning and includes a historical backfill and a unit test.",
-    "technologies": ["Python", "PostgreSQL", "REST API", "requests", "psycopg", "Task Scheduler"],
-    "impact": "Maintains 5,000+ rows of daily weather since 2020 with idempotent upserts, so re-runs never duplicate data and missed days catch up automatically.",
+    "description": "Python pipeline that pulls daily weather for 14 major cities from the Open-Meteo REST API, reshapes the JSON into clean rows, and loads them into local and Neon cloud PostgreSQL. Scheduled daily, with a historical backfill, rate-limit retries and a unit test.",
+    "technologies": ["Python", "PostgreSQL", "Neon", "REST API", "GitHub Actions", "psycopg"],
+    "impact": "Maintains 35,000+ rows of daily weather since 2020 with idempotent upserts, so re-runs never duplicate data and missed days catch up automatically.",
     "liveDemo": "#",
     "github": "https://github.com/oduor254/data-projects/tree/main/weather-etl",
     "category": "Data Engineering"
@@ -95,5 +95,15 @@
     "liveDemo": "#",
     "github": "https://github.com/oduor254/data-projects/tree/main/sql-weather-analysis",
     "category": "Analytics"
+  },
+  {
+    "id": 10,
+    "title": "World Weather Dashboard (Full-Stack)",
+    "description": "Interactive dashboard for 14 cities built on the ETL pipeline's data. Next.js API routes run parameterised SQL against Neon Postgres; the React frontend shows daily temperatures, rainy seasons and a clickable city ranking, with tooltips, data tables and dark mode.",
+    "technologies": ["Next.js", "TypeScript", "PostgreSQL", "Neon", "Recharts", "Vercel"],
+    "impact": "Turns a daily data pipeline into a live, public product: data flows from API to database to dashboard with no manual steps.",
+    "liveDemo": "https://data-projects-eight.vercel.app/",
+    "github": "https://github.com/oduor254/data-projects/tree/main/weather-dashboard",
+    "category": "Dashboard"
   }
 ]

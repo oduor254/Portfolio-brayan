@@ -82,7 +82,7 @@
     "description": "Python pipeline that pulls daily weather for 14 major cities from the Open-Meteo REST API, reshapes the JSON into clean rows, and loads them into local and Neon cloud PostgreSQL. Scheduled daily, with a historical backfill, rate-limit retries and a unit test.",
     "technologies": ["Python", "PostgreSQL", "Neon", "REST API", "GitHub Actions", "psycopg"],
     "impact": "Maintains 35,000+ rows of daily weather since 2020 with idempotent upserts, so re-runs never duplicate data and missed days catch up automatically.",
-    "liveDemo": "#",
+    "liveDemo": "https://data-projects-eight.vercel.app/etl",
     "github": "https://github.com/oduor254/data-projects/tree/main/weather-etl",
     "category": "Data Engineering"
   },
@@ -92,7 +92,7 @@
     "description": "Six questions answered in PostgreSQL on the pipeline's data, from aggregates and CTEs to window functions (RANK, LAG, rolling sums) and a gaps-and-islands query for consecutive dry days.",
     "technologies": ["SQL", "PostgreSQL", "Window Functions", "CTEs", "pgAdmin"],
     "impact": "Confirmed Kenya's two rainy seasons in the data and surfaced a 48-day drought in Nairobi in early 2023 and a 2°C rise in average highs from 2020 to 2024.",
-    "liveDemo": "#",
+    "liveDemo": "https://data-projects-eight.vercel.app/sql",
     "github": "https://github.com/oduor254/data-projects/tree/main/sql-weather-analysis",
     "category": "Analytics"
   },
@@ -102,7 +102,7 @@
     "description": "Interactive dashboard for 14 cities built on the ETL pipeline's data. Next.js API routes run parameterised SQL against Neon Postgres; the React frontend shows daily temperatures, rainy seasons and a clickable city ranking, with tooltips, data tables and dark mode.",
     "technologies": ["Next.js", "TypeScript", "PostgreSQL", "Neon", "Recharts", "Vercel"],
     "impact": "Turns a daily data pipeline into a live, public product: data flows from API to database to dashboard with no manual steps.",
-    "liveDemo": "https://data-projects-eight.vercel.app/",
+    "liveDemo": "https://data-projects-eight.vercel.app/weather",
     "github": "https://github.com/oduor254/data-projects/tree/main/weather-dashboard",
     "category": "Dashboard"
   }
